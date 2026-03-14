@@ -416,3 +416,14 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+#images
+*.png
+*.jpg
+*.webp
+
+#icon
+*.ico
+
+#manifest
+*.webmanifest
